@@ -1,0 +1,11 @@
+Họ tên: Phạm Vũ Tuấn Kiệt
+Mã sinh viên
+Lớp: CNTT2
+Mã đề A
+
+Câu 1
+- Sửa dòng đó thành `<link rel="stylesheet" href="css/style.css">`
+- Nếu sửa vào element, sau khi tải lại thì màu không còn. Muốn lưu gợi ý thì sửa trực tiếp vào máy chủ mẹ
+Câu 2
+
+Câu 3
